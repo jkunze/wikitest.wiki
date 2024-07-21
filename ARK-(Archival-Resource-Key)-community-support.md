@@ -1,10 +1,10 @@
-This wiki links to documents that support the ARK community, including the meeting agendas and notes for the ARK Alliance working groups.
+These documents are of interest to people supporting ARK community activities, but not necessarily to general ARK users. They mostly consist of meeting agendas and notes for the ARK Alliance working groups.
 
-* NAAN Registry Working Group
-* Outreach Working Group
-* Technical Working Group
-* Advisory Group
+* Outreach Working Group Agendas and Notes
+* Technical Working Group Agendas and Notes
+* Advisory Group Agendas and Notes
+* NAAN Registry Working Group Agendas and Notes (private)
 
-There is also a partial snapshot of the former ARKs-in-the-Open wiki that was hosted by LYRASIS (and Duraspace) 2018-2024. Missing from the snapshot, in order to avoid confusion and duplication, are a few documents (e.g., FAQs) that are carried forward via arks.org, as well as the working group agendas and notes carried forward in the list above.
+Here you will also find a partial snapshot of the former ARKs-in-the-Open wiki that was hosted by LYRASIS (and Duraspace) 2018-2024. Missing from the snapshot, in order to avoid confusion and duplication, are a few documents (e.g., FAQs) that have been carried forward in updated form via the public-facing arks.org website.
 
-* ARKs-in-the-Open partial archive (for reference only, not maintained)
+* ARKs-in-the-Open partial archive (for reference, not maintained)
