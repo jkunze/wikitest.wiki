@@ -5,6 +5,6 @@ The document sets listed below are maintained by those who directly support ARK 
 * Advisory Group -- Agendas and Notes
 * NAAN Registry Working Group -- Agendas and Notes (not public due to PII)
 
-Here you will also find a partial archive of the former ARKs-in-the-Open wiki that was hosted by LYRASIS (and Duraspace) 2018-2024. To avoid confusion and duplication, the archive is partial in that a few documents (e.g., FAQs) were moved out of the archive to be carried forward in updated form on the public-facing arks.org website.
+Here you will also find a partial archive of the former ARKs-in-the-Open wiki that was hosted by LYRASIS (and Duraspace) 2018-2024. To avoid confusion and duplication, the archive is partial in that a few documents (e.g., FAQs) were moved out in order to be carried forward in updated form on the public-facing arks.org website.
 
-* ARKs-in-the-Open partial archive (for reference, not maintained)
+* Archive of the old ARKs-in-the-Open site (partial, not maintained, and for reference only)
