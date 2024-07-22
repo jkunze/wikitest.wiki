@@ -1,4 +1,4 @@
-These documents are of interest to people supporting ARK community activities, but not necessarily to general ARK users. They mostly consist of meeting agendas and notes for the ARK Alliance working groups.
+The document sets listed below are of interest to those who directly support ARK community activities. They are not likely of general interest to ARK users and mostly consist of meeting agendas and notes for the ARK Alliance working groups.
 
 * Outreach Working Group -- Agendas and Notes
 * Technical Working Group -- Agendas and Notes
