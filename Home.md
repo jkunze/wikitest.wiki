@@ -1,6 +1,6 @@
-# Editing ARK (Archival Resource Key) community support
+# ARK (Archival Resource Key) community support
 
-The document sets listed below are maintained by those who directly support ARK community activities. Consisting mostly of meeting agendas and notes for ARK Alliance (arks.org) working groups, they are unlikely to be of general interest to ARK users.
+The document sets listed below are maintained by those who directly support ARK community activities. Unlikely to be of general interest, they consist mostly of meeting agendas and notes for ARK Alliance (arks.org) working groups.
 
 * Outreach Working Group -- Agendas and Notes
 * Technical Working Group -- Agendas and Notes
