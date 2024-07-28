@@ -2,7 +2,7 @@
 
 The document sets listed below are maintained by those who directly support ARK community activities. Unlikely to be of general interest, they consist mostly of meeting agendas and notes for ARK Alliance (arks.org) working groups.
 
-* [Outreach Group Meetings](Outreach-Group-Meetings/)
+* [Outreach Group Meetings](Outreach-Group-Meetings/index)
 * [Technical Group Meetings](Technical-Group-Meetings/)
 * [Advisory Group Meetings](Advisory-Group-Meetings/)
 * [NAAN Group Meetings](NAAN-Group-Meetings/) (not public due to PII)
