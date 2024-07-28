@@ -1,4 +1,4 @@
-[Outreach](Outreach%20Working%20Group)
-NAAN
-Tech
-AG
+[Outreach Meetings](Outreach-Group-Meetings)
+[NAAN Meetings](NAAN-Group-Meetings)
+[Technical Meetings](Technical-Group-Meetings)
+[Advisory Meetings](Advisory-Group-Meetings)
