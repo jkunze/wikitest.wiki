@@ -15,5 +15,5 @@ duplication, the archive is missing a few documents of general ARK community
 interest that are actively maintained on the public-facing arks.org website,
 for example, the FAQs, events calendar, working group introductory pages.
 
-* [Partial archive of the ARKs-in-the-Open site, 2018-2024](index)
+* [Partial archive of the ARKs-in-the-Open site, 2018-2024](Partial ARKs-in-the-Open Archive)
   (not maintained, for reference only)
