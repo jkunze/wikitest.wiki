@@ -1,5 +1,3 @@
-# ARKA Outreach WG
-
 * [WG home page at arks.org](https://arks.org/community/outreach-wg)
 * Working documents (XXX)
 
