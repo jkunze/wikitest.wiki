@@ -21,4 +21,4 @@ pages.
 * [Partial archive of the ARKs-in-the-Open site, 2018-2024](Partial%20AITO%20Archive)
   &nbsp;&nbsp;&nbsp; (not maintained, for reference only)
 
-![](images/icons/contenttypes/home_page_16.png)
+![image](images/icons/contenttypes/home_page_16)
