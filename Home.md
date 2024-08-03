@@ -7,6 +7,7 @@ and past meeting agendas and notes for [ARK Alliance](https://arks.org) working
 groups, as well as working drafts of proposals and specifications.
 
 | * [Outreach Group Meetings](Outreach-Group-Meetings/index) | xxx |
+|:--:|:--:|
 | * [Technical Group Meetings](Technical-Group-Meetings/index) | xxx |
 | * [Advisory Group Meetings](Advisory-Group-Meetings/index) | xxx |
 | * [NAAN Group Meetings](NAAN-Group-Meetings/index) \
