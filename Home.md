@@ -1,8 +1,8 @@
 # ARK (Archival Resource Key) community pages
 
-<img src="building_the_ark.jpg" width="500">
+<img src="building_the_ark.jpg" width="400">
 
-Documents on this site are maintained by, and are for the benefit of, those who
+Documents on this site are maintained by, and for the benefit of, those who
 directly support [ARK community](https://arks.org/community) activities. They
 are unlikely to be of general ARK user interest, consisting mostly of current
 and past meeting agendas and notes for [ARK Alliance](https://arks.org) working
@@ -11,14 +11,15 @@ groups, as well as working drafts of proposals and specifications.
 * [Outreach Group Meetings](ogindex)
 * [Technical Group Meetings](Technical-Group-Meetings/tgindex)
 * [Advisory Group Meetings](Advisory-Group-Meetings/agindex)
-* [NAAN Group Meetings](NAAN-Group-Meetings/ngindex) &nbsp;&nbsp;&nbsp; (not public due to PII)
+* [NAAN Group Meetings](NAAN-Group-Meetings/ngindex)
+  &nbsp;&nbsp;&nbsp; (not public due to PII)
 
-There is a partial archive of the ARKs-in-the-Open wiki, no longer maintained,
-that was hosted by LYRASIS (and Duraspace) 2018-2024. To avoid confusion and
-duplication, the archive links to newer versions of few documents still relevant to the ARK
-community interest that are actively maintained on the public-facing arks.org
-website, for example, the FAQs, events calendar, and working group introductory
-pages.
+There is also a partial archive of the ARKs-in-the-Open wiki, no longer
+maintained, that was hosted by LYRASIS (and Duraspace) 2018-2024. To avoid
+confusion and duplication, the archive links to newer versions of documents
+still relevant to the ARK community and that are actively maintained on the
+public-facing [ARK Alliance](https://arks.org) website, for example, the FAQs,
+events calendar, and working group home pages.
 
-* [Partial archive of ARKs-in-the-Open](Partial%20AITO%20Archive)
+* [Partial archive of ARKs-in-the-Open](Partial-AITO-Archive)
   &nbsp;&nbsp;&nbsp; (wiki site from 2018-2024, no longer maintained)
