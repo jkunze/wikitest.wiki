@@ -1,16 +1,16 @@
 # ARK (Archival Resource Key) community pages
 
 Documents on this site are maintained by, and are for the benefit of, those who
-directly support ARK [community activities](https://arks.org/community). They
+directly support [ARK community](https://arks.org/community) activities. They
 are unlikely to be of general ARK user interest, consisting mostly of current
 and past meeting agendas and notes for [ARK Alliance](https://arks.org) working
 groups, as well as working drafts of proposals and specifications.
 
-* [Outreach Group Meetings](Outreach-Group-Meetings/index)
-* [Technical Group Meetings](Technical-Group-Meetings/index)
-* [Advisory Group Meetings](Advisory-Group-Meetings/index)
-* [NAAN Group Meetings](NAAN-Group-Meetings/index)
-  %20%20%20 (not public due to PII)
+| * [Outreach Group Meetings](Outreach-Group-Meetings/index) | xxx |
+| * [Technical Group Meetings](Technical-Group-Meetings/index) | xxx |
+| * [Advisory Group Meetings](Advisory-Group-Meetings/index) | xxx |
+| * [NAAN Group Meetings](NAAN-Group-Meetings/index) \
+    &nbsp;&nbsp;&nbsp; (not public due to PII) | xxx |
 
 There is a partial archive of the ARKs-in-the-Open wiki, no longer maintained,
 that was hosted by LYRASIS (and Duraspace) 2018-2024. To avoid confusion and
@@ -20,4 +20,4 @@ website, for example, the FAQs, events calendar, and working group introductory
 pages.
 
 * [Partial archive of the ARKs-in-the-Open site, 2018-2024](Partial%20AITO%20Archive)
-  %20%20%20 (not maintained, for reference only)
+  &nbsp;&nbsp;&nbsp; (not maintained, for reference only)
