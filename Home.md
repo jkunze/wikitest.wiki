@@ -1,6 +1,6 @@
 # ARK (Archival Resource Key) community pages
 
-<img src="building_the_ark.jpg" width="48">
+<img src="building_the_ark.jpg" width="300">
 
 Documents on this site are maintained by, and are for the benefit of, those who
 directly support [ARK community](https://arks.org/community) activities. They
@@ -22,5 +22,3 @@ pages.
 
 * [Partial archive of the ARKs-in-the-Open site, 2018-2024](Partial%20AITO%20Archive)
   &nbsp;&nbsp;&nbsp; (not maintained, for reference only)
-
-![image](building_the_ark.jpg)
