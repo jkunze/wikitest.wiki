@@ -1,11 +1,12 @@
-# ARK Alliance (ARKA) Outreach Working Group (WG) Pages
+# ARKA Outreach WG
 
 * [WG home page at arks.org](https://arks.org/community/outreach-wg)
-* Working documents
+* Working documents (XXX)
 
-## Meeting agendas and notes, most recent first
+## Meeting agendas and notes
 
-To create a new meeting agenda, start by making a copy of a recent meeting.
+Meeting order is most recent first. To create a new meeting agenda, start by
+copying a recent meeting and using the same dated-file-name format.
 
 * [[2024-06-27 Outreach WG Agenda and Notes]]
 * [[2024-04-25 Outreach WG Agenda and Notes]]
@@ -25,6 +26,7 @@ To create a new meeting agenda, start by making a copy of a recent meeting.
 * [[2022-04-28 Outreach WG Agenda and Notes]]
 * [[2022-03-24 Outreach WG Agenda and Notes]]
 * [[2022-02-24 Outreach WG Agenda and Notes]]
+---
 * [[2021-12-09-Outreach-WG-Agenda-and-Notes]]
 * [[2021-10-28-Outreach-WG-Agenda-and-Notes]]
 * [[2021-09-23-Outreach-WG-Agenda-and-Notes]]
@@ -33,6 +35,7 @@ To create a new meeting agenda, start by making a copy of a recent meeting.
 * [[2021-04-22-Outreach-WG-Agenda-and-Notes]]
 * [[2021-03-25-Outreach-WG-Agenda-and-Notes]]
 * [[2021-02-25-Outreach-WG-Agenda-and-Notes]]
+---
 * [[2020-10-22-Outreach-WG-Agenda-and-Notes]]
 * [[2020-09-24-Outreach-WG-Agenda-and-Notes]]
 * [[2020-08-27-Outreach-WG-Agenda-and-Notes]]
@@ -40,6 +43,7 @@ To create a new meeting agenda, start by making a copy of a recent meeting.
 * [[2020-04-23-Outreach-WG-Agenda-and-Notes]]
 * [[2020-03-26-Outreach-WG-Agenda-and-Notes]]
 * [[2020-02-27-Outreach-WG-Agenda-and-Notes]]
+---
 * [[2019-12-12-Outreach-WG-Agenda-and-Notes]]
 * [[2019-11-14-Outreach-WG-Agenda-and-Notes]]
 * [[2019-09-12-Outreach-WG-Agenda-and-Notes]]
@@ -53,3 +57,4 @@ To create a new meeting agenda, start by making a copy of a recent meeting.
 * [[2019-04-25-Outreach-WG-Agenda-and-Notes]]
 * [[2019-04-11-Outreach-WG-Agenda-and-Notes]]
 * [[2019-03-28-Outreach-WG-Agenda-and-Notes]]
+---
