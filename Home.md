@@ -1,6 +1,7 @@
 # ARK (Archival Resource Key) community pages
 
-<img src="images/building_the_ark.jpg" width="400">
+<img src="images/building_the_ark.jpg" width="400"
+ alt="Image of 3 workers building the biblical ARK, Johannette Ravenelle, illuminator, ca 1401. This image also happens to have an ARK identifier -- https://gallica.bnf.fr/ark:/12148/btv1b8449691v/f29. Source gallica.bnf.fr / National Library of France">
 
 Documents on this site are maintained by, and for the benefit of, those who
 directly support [ARK community](https://arks.org/community) activities. They
@@ -17,9 +18,9 @@ groups, as well as working drafts of proposals and specifications.
 There is also a partial archive of the ARKs-in-the-Open wiki, no longer
 maintained, that was hosted by LYRASIS (and Duraspace) 2018-2024. To avoid
 confusion and duplication, the archive links to newer versions of documents
-still relevant to the ARK community and that are actively maintained on the
-public-facing [ARK Alliance](https://arks.org) website, for example, the FAQs,
-events calendar, and working group home pages.
+relevant to the ARK community made available on the actively maintained
+[ARK Alliance](https://arks.org) website, such as the ARK FAQs, events
+calendar, and working group home pages.
 
 * [Partial archive of ARKs-in-the-Open](Partial-AITO-Archive)
   &nbsp;&nbsp;&nbsp; (wiki site from 2018-2024, no longer maintained)
