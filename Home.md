@@ -9,8 +9,7 @@ are unlikely to be of general ARK user interest, consisting mostly of current
 and past meeting agendas and notes for [ARK Alliance](https://arks.org) working
 groups, as well as working drafts of proposals and specifications.
 
-* [[ARKA Outreach WG Wiki]]
-* [Outreach Group Meetings](ogindex)
+* [[ARKA Outreach WG wiki]]
 * [Technical Group Meetings](Technical-Group-Meetings/tgindex)
 * [Advisory Group Meetings](Advisory-Group-Meetings/agindex)
 * [NAAN Group Meetings](NAAN-Group-Meetings/ngindex)
