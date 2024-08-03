@@ -1,6 +1,6 @@
 # ARK (Archival Resource Key) community pages
 
-<img src="images/icons/contenttypes/home_page_16.png" width="500">
+<img src="building_the_ark.jpg" width="500">
 
 Documents on this site are maintained by, and are for the benefit of, those who
 directly support [ARK community](https://arks.org/community) activities. They
@@ -20,5 +20,5 @@ community interest that are actively maintained on the public-facing arks.org
 website, for example, the FAQs, events calendar, and working group introductory
 pages.
 
-* [Partial archive of the ARKs-in-the-Open site, 2018-2024](Partial%20AITO%20Archive)
-  &nbsp;&nbsp;&nbsp; (not maintained, for reference only)
+* [Partial archive of ARKs-in-the-Open](Partial%20AITO%20Archive)
+  &nbsp;&nbsp;&nbsp; (wiki site from 2018-2024, no longer maintained)
