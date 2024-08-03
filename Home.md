@@ -1,6 +1,6 @@
 # ARK (Archival Resource Key) community pages
 
-<img src="building_the_ark.jpg" width="400">
+<img src="images/building_the_ark.jpg" width="400">
 
 Documents on this site are maintained by, and for the benefit of, those who
 directly support [ARK community](https://arks.org/community) activities. They
