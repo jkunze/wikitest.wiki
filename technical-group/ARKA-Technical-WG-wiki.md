@@ -1,13 +1,24 @@
-* [WG home page at arks.org](https://arks.org/community/technical-wg)
-* [[Inflection-change-proposal]]
-* Other WG documents    (XXX)
+#### Teleconference schedule
+
+WG meetings are generally held every other month, **08:00-09:00 San Francisco time, on the second Tuesday**. Connection details are included in calendar invitations.
+
+#### WG communication
+
+Members use the email list [arka-technical-wg@googlegroups.com](mailto:arka-technical-wg@googlegroups.com) and its [online archive](https://groups.google.com/g/arka-technical-wg). Email to all ARKA groups at once can be done via the [ARKA group union list](https://groups.google.com/g/archival-resource-key-alliance).
+
+#### Other
+
+* [WG recruiting page](https://arks.org/community/technical-wg), which lists goals and membership
+* [Ancillary documents](#wg-documents)
 
 ## Meeting agendas and notes
 
-Meeting are listed most recent first. To create a new meeting agenda for a
-given date, copy a recent meeting to a new filename while observing the
-dated filename format of the others. Note the new content conventions in place
-since August 2024 (due to the transition from Confluence wiki to Github wiki).
+Meetings are listed most recent first. To create a new meeting agenda for a
+given date, copy the most recent meeting link below, change the date (keeping
+the date format), and save. Then copy the most meeting content to your clipboard,
+click the link you just created to open a new empty document, paste, and make
+appropriate changes within the general format. Note that in page titles all
+hyphens are automatically replaced by spaces, so YYYY-MM-DD becomes YYYY MM DD.
 
 * [[2024-07-09-Technical-WG-Agenda-and-Notes]]
 * [[2024-06-11-Technical-WG-Agenda-and-Notes]]
@@ -68,3 +79,7 @@ since August 2024 (due to the transition from Confluence wiki to Github wiki).
 * [[2019-03-18-Technical-WG-Agenda-and-Notes]]
 * [[2019-03-04-Technical-WG-Agenda-and-Notes]]
 ---
+
+## WG Documents
+
+* [[Inflection-change-proposal]]
