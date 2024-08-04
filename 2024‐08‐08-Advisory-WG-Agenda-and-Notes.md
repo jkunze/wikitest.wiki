@@ -4,7 +4,7 @@
 ### Goals
 * Stop Moriarty
 
-### Discussion items**
+### Discussion items
 
 | Item | Notes |
 | :---- | :---- |
