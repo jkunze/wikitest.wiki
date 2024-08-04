@@ -1,10 +1,14 @@
 * [WG home page at arks.org](https://arks.org/community/outreach-wg)
-* Working documents (XXX)
+* [[Calendar-of-events]]   (XXX now on arks.org/events)
+* [[Email-lists-groups-forums-for-outreach]]    (XXX rename)
+* Other WG documents    (XXX)
 
 ## Meeting agendas and notes
 
-Meeting order is most recent first. To create a new meeting agenda, start by
-copying a recent meeting and using the same dated-file-name format.
+Meeting are listed most recent first. To create a new meeting agenda for a
+given date, copy a recent meeting to a new filename while observing the
+dated filename format of the others. Note the new content conventions in place
+since August 2024 (due to the transition from Confluence wiki to Github wiki).
 
 * [[2024-06-27 Outreach WG Agenda and Notes]]
 * [[2024-04-25 Outreach WG Agenda and Notes]]
