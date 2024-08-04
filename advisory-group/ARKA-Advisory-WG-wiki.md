@@ -1,5 +1,5 @@
 * [WG home page at arks.org](https://arks.org/community/advisory-wg)
-* [[ARK-Alliance-Community-Leaders]]
+* [[ARKA-Community-Leaders]]
 * Other WG documents    (XXX)
 
 ## Meeting agendas and notes
@@ -9,6 +9,9 @@ given date, copy a recent meeting to a new filename while observing the
 dated filename format of the others. Note the new content conventions in place
 since August 2024 (due to the transition from Confluence wiki to Github wiki).
 
+* [[2024-06-13-Advisory-WG-Agenda-and-Notes]]
+* [[2024-04-11-Advisory-WG-Agenda-and-Notes]]
+* [[2024-02-08-Advisory-WG-Agenda-and-Notes]]
 ---
 * [[2023-11-09-Advisory-WG-Agenda-and-Notes]]
 * [[2023-09-14-Advisory-WG-Agenda-and-Notes]]
