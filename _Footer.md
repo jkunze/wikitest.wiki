@@ -1,1 +1,1 @@
-[WG Backround]() | [ARKA Calendar](Calendar-of-events) | [ARK Alliance](https://arks.org) | [N2T.net](https://n2t.net)
+[WG Background]() | [ARKA Calendar](Calendar-of-events) | [ARK Alliance](https://arks.org) | [N2T.net](https://n2t.net)
