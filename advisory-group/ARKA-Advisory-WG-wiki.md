@@ -10,8 +10,7 @@ the date format), copy the meeting content to your clipboard, and click the
 link you just created to open a new empty document. Paste in the content and,
 while keeping the general format, make changes appropriate to the new meeting.
 
-* [[2024-08-09-Advisory-WG-Agenda-and-Notes]]
-* [2024-08-08-Advisory-WG-Agenda-and-Notes](2024-08-08-Advisory-WG-Agenda-and-Notes)
+* [[2024-08-08-Advisory-WG-Agenda-and-Notes]]
 * [[2024-06-13-Advisory-WG-Agenda-and-Notes]]
 * [[2024-04-11-Advisory-WG-Agenda-and-Notes]]
 * [[2024-02-08-Advisory-WG-Agenda-and-Notes]]
