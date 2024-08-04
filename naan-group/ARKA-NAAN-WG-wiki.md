@@ -1,5 +1,4 @@
 * [WG home page at arks.org](https://arks.org/community/naan-wg)
-* [[Calendar-of-events]]   (XXX now on arks.org/events)
 * [[Curator-Duty-Roster]]
 * Other WG documents    (XXX)
 

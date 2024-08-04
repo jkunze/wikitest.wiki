@@ -13,6 +13,7 @@ groups, as well as working drafts of proposals and specifications.
 * [[ARKA Technical WG wiki]]
 * [Advisory Group Meetings](Advisory-Group-Meetings/agindex)
 * [[ARKA NAAN WG wiki]] &nbsp;&nbsp;&nbsp; (not public due to PII)
+* [[Calendar-of-events]]   (XXX now on arks.org/events)
 
 There is also a partial archive of the ARKs-in-the-Open wiki, no longer
 maintained, that was hosted by LYRASIS (and Duraspace) 2018-2024. To avoid

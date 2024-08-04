@@ -1,5 +1,4 @@
 * [WG home page at arks.org](https://arks.org/community/outreach-wg)
-* [[Calendar-of-events]]   (XXX now on arks.org/events)
 * [[Email-lists-groups-forums-for-outreach]]    (XXX rename)
 * Other WG documents    (XXX)
 

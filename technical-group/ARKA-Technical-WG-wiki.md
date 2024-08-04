@@ -1,6 +1,6 @@
 * [WG home page at arks.org](https://arks.org/community/naan-wg)
-* [[Calendar-of-events]]   (XXX now on arks.org/events)
 * [[Inflection-change-proposal]]
+* Other WG documents    (XXX)
 
 ## Meeting agendas and notes
 
