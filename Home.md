@@ -10,7 +10,7 @@ and past meeting agendas and notes for [ARK Alliance](https://arks.org) working
 groups, as well as working drafts of proposals and specifications.
 
 * [[ARKA Outreach WG wiki]]
-* [[ARKA Technical WG wiki]
+* [[ARKA Technical WG wiki]]
 * [Advisory Group Meetings](Advisory-Group-Meetings/agindex)
 * [[ARKA NAAN WG wiki]] &nbsp;&nbsp;&nbsp; (not public due to PII)
 
