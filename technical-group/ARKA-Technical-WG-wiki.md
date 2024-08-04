@@ -4,9 +4,7 @@ WG meetings are generally held every other month, **08:00-09:00 San Francisco ti
 
 #### WG communication
 
-Members use the email list [arka-technical-wg@googlegroups.com](mailto:arka-technical-wg@googlegroups.com) and its [online archive](https://groups.google.com/g/arka-technical-wg). Email to all ARKA groups at once can be done via the [ARKA group union list](https://groups.google.com/g/archival-resource-key-alliance).
-
-#### Other
+Members use the email list [arka-technical-wg@googlegroups.com](mailto:arka-technical-wg@googlegroups.com) and its [online archive](https://groups.google.com/g/arka-technical-wg). Use the [ARKA group union list](https://groups.google.com/g/archival-resource-key-alliance) to email all ARKA groups at once.
 
 * [WG recruiting page](https://arks.org/community/technical-wg), which lists goals and membership
 * [Ancillary documents](#wg-documents)
