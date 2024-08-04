@@ -1,7 +1,8 @@
 Specific Tasks
 --------------
 
-Start here at this [curator checklist] (https://github.com/CDLUC3/naan_reg_priv/blob/main/curator_check_list.md)
+Start here at this
+[curator checklist](https://github.com/CDLUC3/naan_reg_priv/blob/main/curator_check_list.md)
 for responding to NAAN requests. This will require access to a private github
 repo that should have received an invitation to join. Note that unless you have
 an unexpired cookie, you may have to re-authenticate at github to avoid what
@@ -32,8 +33,8 @@ Duty Roster
 The roster below indicates a primary and a backup curator on duty for a given
 period of time. The duties are (a) to respond to incoming NAAN requests within
 2 business days and (b) to facilitate any NAAN working group meeting that falls
-in that time period. Here is the [curator
-checklist](https://github.com/CDLUC3/naan_reg_priv/blob/main/curator_check_list.md)
+in that time period. Here is the
+[curator checklist](https://github.com/CDLUC3/naan_reg_priv/blob/main/curator_check_list.md)
 to follow for responding to NAAN requests; note that unless you have an
 unexpired cookie, you may have to re-authenticate at github to avoid what looks
 like a 404 error (a security "feature", not a bug :) for private repos.
