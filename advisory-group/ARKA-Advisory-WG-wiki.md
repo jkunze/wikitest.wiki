@@ -1,14 +1,16 @@
 * [WG home page at arks.org](https://arks.org/community/advisory-wg)
 * [[ARKA-Community-Leaders]]
-* Other WG documents    (XXX)
+* [WG documents](#wg-documents)
 
 ## Meeting agendas and notes
 
-Meeting are listed most recent first. To create a new meeting agenda for a
-given date, copy a recent meeting to a new filename while observing the
-dated filename format of the others. Note the new content conventions in place
-since August 2024 (due to the transition from Confluence wiki to Github wiki).
+Meetings are listed most recent first. To create a new meeting agenda for a
+given date, copy the most recent meeting link below, change the date (keeping
+the date format), copy the meeting content to your clipboard, and click the
+link you just created to open a new empty document. Paste in the content and,
+while keeping the general format, make changes appropriate to the new meeting.
 
+* [[2024-08-08-Advisory-WG-Agenda-and-Notes]]
 * [[2024-06-13-Advisory-WG-Agenda-and-Notes]]
 * [[2024-04-11-Advisory-WG-Agenda-and-Notes]]
 * [[2024-02-08-Advisory-WG-Agenda-and-Notes]]
@@ -54,3 +56,7 @@ since August 2024 (due to the transition from Confluence wiki to Github wiki).
 * [[2018-09-27-Advisory-WG-Agenda-and-Notes]]
 * [[2018-07-17-Advisory-WG-Agenda-and-Notes]]
 ---
+
+## WG Documents
+
+Docs here
