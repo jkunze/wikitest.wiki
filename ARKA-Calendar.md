@@ -1,11 +1,3 @@
-\---
-
-confluence-id: 208341505
-
-confluence-space: %%CONFLUENCE-SPACE%%
-
-\---
-
 Calendar of events
 ==================
 
