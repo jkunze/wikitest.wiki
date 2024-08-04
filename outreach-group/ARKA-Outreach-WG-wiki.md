@@ -20,13 +20,6 @@ click the link you just created to open a new empty document, paste, and make
 appropriate changes within the general format. Note that in page titles all
 hyphens are automatically replaced by spaces, so YYYY-MM-DD becomes YYYY MM DD.
 
-## Meeting agendas and notes
-
-Meeting are listed most recent first. To create a new meeting agenda for a
-given date, copy a recent meeting to a new filename while observing the
-dated filename format of the others. Note the new content conventions in place
-since August 2024 (due to the transition from Confluence wiki to Github wiki).
-
 * [[2024-06-27 Outreach WG Agenda and Notes]]
 * [[2024-04-25 Outreach WG Agenda and Notes]]
 * [[2024-02-22 Outreach WG Agenda and Notes]]
