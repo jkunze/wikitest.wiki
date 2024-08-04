@@ -1,4 +1,12 @@
-ARKA Advisory WG meetings are teleconferences generally held every other month, **16:00-17:00 UTC, on the second Thursday**. Connection details are included in calendar invitations.
+#### Teleconference schedule
+
+WG meetings are generally held every other month, **16:00-17:00 UTC, on the second Thursday**. Connection details are included in calendar invitations.
+
+#### WG communication
+
+Members use the email list [arka-advisory-group@googlegroups.com](mailto:arka-advisory-group@googlegroups.com) and its [online archive](https://groups.google.com/g/arka-advisory-group). Email to all ARKA groups at once can be done via the [ARKA group union list](https://groups.google.com/g/archival-resource-key-alliance).
+
+#### Other
 
 * [WG recruiting page](https://arks.org/community/advisory-wg), which lists goals and membership
 * [Ancillary documents](#wg-documents)
