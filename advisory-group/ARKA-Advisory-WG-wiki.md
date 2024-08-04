@@ -1,4 +1,4 @@
-* [WG home page at arks.org](https://arks.org/community/naan-wg)
+* [WG home page at arks.org](https://arks.org/community/advisory-wg)
 * [[ARK-Alliance-Community-Leaders]]
 * Other WG documents    (XXX)
 
