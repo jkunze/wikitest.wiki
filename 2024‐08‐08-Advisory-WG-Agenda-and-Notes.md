@@ -5,8 +5,8 @@
 * Stop Moriarty
 
 ### Discussion items
-| :---- | :---- |
 | Item | Notes |
+| :---- | :---- |
 | Announcements | * first point <br>* second point |
 | Any news items we should blog about? Any calls for papers, submission deadlines, upcoming meetings we should note? See Calendar of Events ([[ARKA-Calendar]]) | Submitted ARK Tutorial proposal to XYZ conference |
 | Updates from Groups: <br>* Technical <br>* NAAN <br>* Outreach | |
