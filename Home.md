@@ -12,8 +12,7 @@ groups, as well as working drafts of proposals and specifications.
 * [[ARKA Outreach WG wiki]]
 * [Technical Group Meetings](Technical-Group-Meetings/tgindex)
 * [Advisory Group Meetings](Advisory-Group-Meetings/agindex)
-* [NAAN Group Meetings](NAAN-Group-Meetings/ngindex)
-  &nbsp;&nbsp;&nbsp; (not public due to PII)
+* [[ARKA NAAN WG wiki]] &nbsp;&nbsp;&nbsp; (not public due to PII)
 
 There is also a partial archive of the ARKs-in-the-Open wiki, no longer
 maintained, that was hosted by LYRASIS (and Duraspace) 2018-2024. To avoid
