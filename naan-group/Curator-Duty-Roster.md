@@ -1,14 +1,18 @@
-Curator Roles and Responsibilities
-==================================
-
 Specific Tasks
 --------------
 
-Start here at this curator checklist for responding to NAAN requests. This will require access to a private github repo that should have received an invitation to join. Note that unless you have an unexpired cookie, you may have to re-authenticate at github to avoid what looks like a 404 error (a security "feature", not a bug for private repos :).
+Start here at this [curator checklist] (https://github.com/CDLUC3/naan_reg_priv/blob/main/curator_check_list.md)
+for responding to NAAN requests. This will require access to a private github
+repo that should have received an invitation to join. Note that unless you have
+an unexpired cookie, you may have to re-authenticate at github to avoid what
+looks like a 404 error (a security "feature", not a bug for private repos :).
 
-The Duty period starts when the monthly WG meeting begins (e.g., 9AM ) and it ends when the _next_ monthly meeting begins.
+The Duty period starts when the monthly WG meeting begins (e.g., 9AM ) and it
+ends when the _next_ monthly meeting begins.
 
-During each Duty period a specific pair of curators – one primary and one secondary – is responsible for handling requests that arrive in their Duty period. Responsibilities of the primary or, if unavailable, the secondary:
+During each Duty period a specific pair of curators – one primary and one
+secondary – is responsible for handling requests that arrive in their Duty
+period. Responsibilities of the primary or, if unavailable, the secondary:
 
 1.  Handle NAAN and Shoulder requests that arrive during the Duty period
 2.  Create a draft “stub” agenda for the next meeting and calendar a task to send out a reminder to the group one week in advance of that meeting. During the meeting at the start of a new Duty period is a good time for the new primary curator to create the next month’s draft meeting agenda and to calendar a reminder task one week in advance of that meeting.
@@ -25,7 +29,14 @@ The Chair and co-chair provide continuity. Their responsibilities include
 Duty Roster
 ===========
 
-The roster below indicates a primary and a backup curator on duty for a given period of time. The duties are (a) to respond to incoming NAAN requests within 2 business days and (b) to facilitate any NAAN working group meeting that falls in that time period. Here is the [curator checklist](https://github.com/CDLUC3/naan_reg_priv/blob/main/curator_check_list.md) to follow for responding to NAAN requests; note that unless you have an unexpired cookie, you may have to re-authenticate at github to avoid what looks like a 404 error (a security "feature", not a bug :) for private repos.
+The roster below indicates a primary and a backup curator on duty for a given
+period of time. The duties are (a) to respond to incoming NAAN requests within
+2 business days and (b) to facilitate any NAAN working group meeting that falls
+in that time period. Here is the [curator
+checklist](https://github.com/CDLUC3/naan_reg_priv/blob/main/curator_check_list.md)
+to follow for responding to NAAN requests; note that unless you have an
+unexpired cookie, you may have to re-authenticate at github to avoid what looks
+like a 404 error (a security "feature", not a bug :) for private repos.
 
 |     |     |     |
 | --- | --- | --- |
