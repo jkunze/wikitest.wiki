@@ -1,5 +1,5 @@
 * [WG home page at arks.org](https://arks.org/community/outreach-wg)
-* [[Email-lists-groups-forums-for-outreach]]    (XXX rename)
+* [[Email-lists-groups-forums-to-use-for-outreach]]
 * Other WG documents    (XXX)
 
 ## Meeting agendas and notes
