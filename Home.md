@@ -11,7 +11,7 @@ groups, as well as working drafts of proposals and specifications.
 
 * [[ARKA Outreach WG wiki]]
 * [[ARKA Technical WG wiki]]
-* [Advisory Group Meetings](Advisory-Group-Meetings/agindex)
+* [[ARKA Advisory WG wiki]]
 * [[ARKA NAAN WG wiki]] &nbsp;&nbsp;&nbsp; (not public due to PII)
 * [[Calendar-of-events]]   (XXX now on arks.org/events)
 
