@@ -4,7 +4,7 @@ WG meetings are generally held every other month, **16:00-17:00 UTC, on the four
 
 #### WG communication
 
-Members use the email list [arka-outreach-wg@googlegroups.com](mailto:arka-outreach-wg@googlegroups.com) and its [online archive](https://groups.google.com/forum/#!forum/arka-outreach-wg). Email to all ARKA groups at once can be done via the [ARKA group union list](https://groups.google.com/g/archival-resource-key-alliance).
+Members use the email list [arka-outreach-wg@googlegroups.com](mailto:arka-outreach-wg@googlegroups.com) and its [online archive](https://groups.google.com/g/arka-outreach-wg). Email to all ARKA groups at once can be done via the [ARKA group union list](https://groups.google.com/g/archival-resource-key-alliance).
 
 #### Other
 
