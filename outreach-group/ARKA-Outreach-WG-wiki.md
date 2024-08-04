@@ -1,6 +1,24 @@
-* [WG home page at arks.org](https://arks.org/community/outreach-wg)
-* [[Email-lists-groups-forums-to-use-for-outreach]]
-* Other WG documents    (XXX)
+#### Teleconference schedule
+
+WG meetings are generally held every other month, **16:00-17:00 UTC, on the fourth Thursday**. Connection details are included in calendar invitations.
+
+#### WG communication
+
+Members use the email list [arka-outreach-wg@googlegroups.com](mailto:arka-outreach-wg@googlegroups.com) and its [online archive](https://groups.google.com/forum/#!forum/arka-outreach-wg). Email to all ARKA groups at once can be done via the [ARKA group union list](https://groups.google.com/g/archival-resource-key-alliance).
+
+#### Other
+
+* [WG recruiting page](https://arks.org/community/outreach-wg), which lists goals and membership
+* [Ancillary documents](#wg-documents)
+
+## Meeting agendas and notes
+
+Meetings are listed most recent first. To create a new meeting agenda for a
+given date, copy the most recent meeting link below, change the date (keeping
+the date format), and save. Then copy the most meeting content to your clipboard,
+click the link you just created to open a new empty document, paste, and make
+appropriate changes within the general format. Note that in page titles all
+hyphens are automatically replaced by spaces, so YYYY-MM-DD becomes YYYY MM DD.
 
 ## Meeting agendas and notes
 
@@ -59,3 +77,7 @@ since August 2024 (due to the transition from Confluence wiki to Github wiki).
 * [[2019-04-11-Outreach-WG-Agenda-and-Notes]]
 * [[2019-03-28-Outreach-WG-Agenda-and-Notes]]
 ---
+
+## WG Documents
+
+* [[Email-lists-groups-forums-to-use-for-outreach]]
