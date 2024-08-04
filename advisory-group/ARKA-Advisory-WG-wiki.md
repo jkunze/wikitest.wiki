@@ -1,14 +1,16 @@
-* [WG home page at arks.org](https://arks.org/community/advisory-wg)
-* [[ARKA-Community-Leaders]]
-* [WG documents](#wg-documents)
+ARKA Advisory WG meetings are teleconferences generally held every other month, **16:00-17:00 UTC, on the second Thursday**. Connection details are included in calendar invitations.
+
+* [WG recruiting page](https://arks.org/community/advisory-wg), which lists goals and membership
+* [Ancillary documents](#wg-documents)
 
 ## Meeting agendas and notes
 
 Meetings are listed most recent first. To create a new meeting agenda for a
 given date, copy the most recent meeting link below, change the date (keeping
-the date format), copy the meeting content to your clipboard, and click the
-link you just created to open a new empty document. Paste in the content and,
-while keeping the general format, make changes appropriate to the new meeting.
+the date format), and save. Then copy the most meeting content to your clipboard,
+click the link you just created to open a new empty document, paste, and make
+appropriate changes within the general format. Note that in page titles all
+hyphens are automatically replaced by spaces, so YYYY-MM-DD becomes YYYY MM DD.
 
 * [[2024-08-08-Advisory-WG-Agenda-and-Notes]]
 * [[2024-06-13-Advisory-WG-Agenda-and-Notes]]
@@ -59,4 +61,4 @@ while keeping the general format, make changes appropriate to the new meeting.
 
 ## WG Documents
 
-Docs here
+* [[ARKA-Community-Leaders]]
