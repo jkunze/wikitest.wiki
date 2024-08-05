@@ -1,10 +1,15 @@
-\---
+#### This archive currently contains many broken links and rough spots that have not yet been fixed after initial conversion of an HTML dump 2024-07-23 of the ARKs-in-the-Open Confluence wiki. 
 
-confluence-id:
+The conversion was done with the assistance of https://github.com/briggsyj/confluence-to-markdown, after failing to get anything working with XML dumps via 
+* https://github.com/KineticCafe/confluence-to-github
+* https://github.com/xtaran/confluence-to-github
+* https://github.com/bkis/confluence-to-github
+* https://github.com/bkis/confluence-to-github
 
-confluence-space: %%CONFLUENCE-SPACE%%
+This is the root of a partial archive of the ARKs-in-the-Open wiki, no longer maintained, that was hosted by LYRASIS (and Duraspace) 2018-2024. 
 
-\---
+To avoid confusion and duplication, this archive will no longer contain meeting notes or some other documents relevant to the ARK community; they will be available elsewhere in newer versions. 
+
 
 ARKs (ARKs in the Open)
 =======================
