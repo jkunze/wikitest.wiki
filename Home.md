@@ -11,7 +11,7 @@ are unlikely to be of general ARK user interest, consisting mostly of meeting ag
 * [[ARKA Advisory WG wiki]]
 * [[ARKA NAAN WG wiki]] &nbsp;&nbsp;&nbsp; (not public due to PII)
 
-This site is still being converted from [ARKs-in-the-Open](https://wiki.lyrasis.org/display/ARKs/ARKs+in+the+Open+Project), which is no longer maintained. 
+Those documents and more are still being converted from the [ARKs-in-the-Open](https://wiki.lyrasis.org/display/ARKs/ARKs+in+the+Open+Project) wiki, which is no longer being maintained. 
 
 * [Partial archive of ARKs-in-the-Open](Partial-AITO-Archive)
   &nbsp;&nbsp;&nbsp; (wiki space from 2018-2024, no longer maintained)
