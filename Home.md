@@ -1,6 +1,6 @@
 | | |
 |:--:|:--:|
-| <h1><br>&nbsp; ARK (Archival Resource Key) community pages <br>&nbsp;<br>&nbsp;</h1> | <h1><img src="images/building_the_ark.jpg" width="500" alt="Image of 3 workers building the biblical ARK, Johannette Ravenelle, illuminator, ca 1401. This image also happens to have an ARK identifier -- https://gallica.bnf.fr/ark:/12148/btv1b8449691v/f29. Source gallica.bnf.fr / National Library of France"></h1> |
+| <h1><br>&nbsp; ARK (Archival Resource Key) community pages <br>&nbsp;<br>&nbsp;</h1> | <img src="images/building_the_ark.jpg" width="500" alt="Image of 3 workers working on the biblical ARK"> |
 
 Documents on this site are maintained by, and for the benefit of, those who
 directly support the [ARK (Archival Resource Key) Alliance](https://arks.org) and the [ARK community](https://arks.org/community). They
