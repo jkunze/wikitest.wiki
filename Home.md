@@ -12,11 +12,7 @@ are unlikely to be of general ARK user interest, consisting mostly of meeting ag
 * [[ARKA NAAN WG wiki]] &nbsp;&nbsp;&nbsp; (not public due to PII)
 
 There is also a partial archive of the ARKs-in-the-Open wiki, no longer
-maintained, that was hosted by LYRASIS (and Duraspace) 2018-2024. To avoid
-confusion and duplication, the archive links to newer versions of documents
-relevant to the ARK community and made available on the actively maintained
-[ARK Alliance](https://arks.org) website, such as the ARK FAQs, events
-calendar, and working group home pages.
+maintained, that was hosted by LYRASIS (and Duraspace) 2018-2024. 
 
 * [Partial archive of ARKs-in-the-Open](Partial-AITO-Archive)
   &nbsp;&nbsp;&nbsp; (wiki site from 2018-2024, no longer maintained)
