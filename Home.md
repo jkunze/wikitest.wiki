@@ -1,6 +1,6 @@
 | | |
 |:--:|:--:|
-| <h1><br>&nbsp; ARK (Archival Resource Key) community pages <br>&nbsp;<br>&nbsp;</h1> | <img src="images/building_the_ark.jpg" width="500" alt="Image of 3 workers working on the biblical ARK"> |
+| <h1><br>&nbsp; ARK (Archival Resource Key) community pages <br>&nbsp;<br>&nbsp;</h1> | <img src="images/building_the_ark.jpg" width="800" alt="Image of 3 workers working on the biblical ARK"> |
 
 Documents on this site are maintained by, and for the benefit of, those who
 directly support the [ARK (Archival Resource Key) Alliance](https://arks.org) and the [ARK community](https://arks.org/community). They
