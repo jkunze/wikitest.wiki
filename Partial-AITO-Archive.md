@@ -27,7 +27,9 @@ ARKs (ARKs in the Open)
 Available Pages:
 ----------------
 
-*   [ARKs in the Open Project](ARKs-in-the-Open-Project_90977633.html) ![](images/icons/contenttypes/home_page_16.png)
+* [[ARKs in the Open Project]]
+
+* xxx [ARKs in the Open Project](ARKs-in-the-Open-Project_90977633.html) ![](images/icons/contenttypes/home_page_16.png)
     
     *   [ARK Identifiers FAQ](ARK-Identifiers-FAQ_131533156.html)
     
